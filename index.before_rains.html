@@ -1,0 +1,294 @@
+﻿<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portofolio | Web3 Developer & Validator</title>
+  <meta name="description" content="Portofolio profesional sebagai developer dan validator jaringan Web3. Menjalankan node, menjaga uptime, dan membangun aplikasi terdesentralisasi.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="images/favicon.png">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#">&lt;YourName /&gt;</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#validator">Validator</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">🌙</button>
+        <button id="menuToggle" class="icon-btn mobile-only" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="section hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Developer & Validator Web3</h1>
+          <p class="lead">Saya membangun produk terdesentralisasi dan mengoperasikan validator dengan fokus pada keamanan, uptime, dan performa jaringan.</p>
+          <div class="hero-cta">
+            <a class="btn primary" href="#projects">Lihat Projects</a>
+            <a class="btn" href="#contact">Hubungi Saya</a>
+          </div>
+          <ul class="hero-metas">
+            <li>Uptime validator: 99.9%+</li>
+            <li>Chains: Cosmos, Polkadot, EVM</li>
+            <li>Infra: Bare-metal & Cloud</li>
+          </ul>
+        </div>
+        <div class="hero-media">
+          <div class="card stats">
+            <h3>Status Node</h3>
+            <dl>
+              <div><dt>Aktif</dt><dd>Ya</dd></div>
+              <div><dt>Signed Blocks</dt><dd>—</dd></div>
+              <div><dt>Slashes</dt><dd>0</dd></div>
+            </dl>
+            <small>Data ini dapat dihubungkan ke API explorer.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container two-col">
+        <div>
+          <h2>Tentang Saya</h2>
+          <p>Saya adalah developer dengan pengalaman membangun aplikasi web3 dan pengelolaan infrastruktur validator. Saya menulis kode yang bersih, dapat diandalkan, serta mengutamakan observabilitas dan otomatisasi.</p>
+          <p>Fokus saya: reliability engineering, performance tuning, dan keamanan operasional node.</p>
+          <div class="quick-facts">
+            <div class="fact"><span>5+ th</span> pengalaman</div>
+            <div class="fact"><span>15+</span> jaringan</div>
+            <div class="fact"><span>0</span> slashes</div>
+          </div>
+        </div>
+        <div class="about-cards">
+          <div class="card">
+            <h3>Nilai</h3>
+            <ul>
+              <li>Transparansi dan keamanan</li>
+              <li>Monitoring 24/7</li>
+              <li>Automation-first</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Tooling</h3>
+            <ul>
+              <li>Ansible, Terraform, Docker</li>
+              <li>Grafana, Prometheus, Loki</li>
+              <li>Nginx, Traefik, HAProxy</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <div class="skill card">
+            <h3>Backend</h3>
+            <ul>
+              <li>Node.js, Go, Rust</li>
+              <li>PostgreSQL, Redis</li>
+              <li>gRPC, REST</li>
+            </ul>
+          </div>
+          <div class="skill card">
+            <h3>DevOps</h3>
+            <ul>
+              <li>Linux, K8s, Docker</li>
+              <li>CI/CD, GitHub Actions</li>
+              <li>IaC: Terraform/Ansible</li>
+            </ul>
+          </div>
+          <div class="skill card">
+            <h3>Web3</h3>
+            <ul>
+              <li>Cosmos SDK, Substrate</li>
+              <li>EVM tooling (Hardhat, Foundry)</li>
+              <li>Validator ops & security</li>
+            </ul>
+          </div>
+          <div class="skill card">
+            <h3>Observability</h3>
+            <ul>
+              <li>Prometheus + Grafana</li>
+              <li>Alerting & SLOs</li>
+              <li>Log aggregation</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Validator -->
+    <section class="section accent" id="validator">
+      <div class="container">
+        <div class="section-head">
+          <h2>Validator Services</h2>
+          <p>Saya menjalankan node validator yang aman, andal, dan terpantau untuk berbagai jaringan. Delegator mendapatkan layanan responsif dan pelaporan transparan.</p>
+        </div>
+        <div class="validator-grid">
+          <article class="card">
+            <h3>Keamanan</h3>
+            <ul>
+              <li>Sentries + sentry firewall</li>
+              <li>HSM/remote signer</li>
+              <li>Backup & DR tested</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Reliability</h3>
+            <ul>
+              <li>Failover otomatis</li>
+              <li>Uptime 99.9%+</li>
+              <li>On-call 24/7</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Transparansi</h3>
+            <ul>
+              <li>Laporan performa bulanan</li>
+              <li>Dashboard publik</li>
+              <li>Komunikasi terbuka</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="networks card">
+          <h3>Jaringan yang Didukung</h3>
+          <ul class="chips">
+            <li class="chip">Cosmos</li>
+            <li class="chip">Osmosis</li>
+            <li class="chip">Juno</li>
+            <li class="chip">Evmos</li>
+            <li class="chip">Polkadot</li>
+            <li class="chip">Kusama</li>
+            <li class="chip">Ethereum L2</li>
+          </ul>
+        </div>
+
+        <div class="contact-cta">
+          <a class="btn primary" href="#contact">Delegasikan atau Kolaborasi</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <h2>Projects Pilihan</h2>
+          <p>Beberapa karya dan kontribusi yang relevan dengan engineering dan validator ops.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project card">
+            <div class="project-body">
+              <h3>Node Orchestrator</h3>
+              <p>Automasi provisioning validator (IaC) dengan Terraform + Ansible, termasuk rolling upgrades dan monitoring.</p>
+            </div>
+            <div class="project-meta">
+              <span class="tag">Terraform</span>
+              <span class="tag">Ansible</span>
+              <span class="tag">Prometheus</span>
+            </div>
+          </article>
+
+          <article class="project card">
+            <div class="project-body">
+              <h3>Cosmos Relayer Toolkit</h3>
+              <p>Toolkit untuk mengelola IBC relayer dengan observabilitas dan alerting.</p>
+            </div>
+            <div class="project-meta">
+              <span class="tag">Go</span>
+              <span class="tag">Cosmos SDK</span>
+              <span class="tag">Grafana</span>
+            </div>
+          </article>
+
+          <article class="project card">
+            <div class="project-body">
+              <h3>Validator Dashboard</h3>
+              <p>Dashboard publik performa validator: uptime, signed blocks, missed blocks, komisi, dan APY.</p>
+            </div>
+            <div class="project-meta">
+              <span class="tag">Next.js</span>
+              <span class="tag">Timeseries DB</span>
+              <span class="tag">API</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section accent" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <h2>Contact</h2>
+          <p>Siap berdiskusi soal kolaborasi, delegasi, atau konsultasi infrastruktur.</p>
+        </div>
+        <div class="contact-grid">
+          <form class="card contact-form" action="https://formspree.io/f/your-id" method="POST">
+            <label>
+              <span>Nama</span>
+              <input type="text" name="name" placeholder="Nama Anda" required>
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" placeholder="email@domain.com" required>
+            </label>
+            <label>
+              <span>Pesan</span>
+              <textarea name="message" rows="5" placeholder="Apa yang bisa saya bantu?" required></textarea>
+            </label>
+            <button class="btn primary" type="submit">Kirim</button>
+          </form>
+          <aside class="card contact-side">
+            <h3>Info</h3>
+            <ul class="contact-list">
+              <li><strong>Email:</strong> <a href="mailto:you@example.com">you@example.com</a></li>
+              <li><strong>Keybase:</strong> <a href="#">@yourhandle</a></li>
+              <li><strong>PGP:</strong> <code id="pgpKey">0xYOURKEY</code> <button class="small" data-copy="#pgpKey">Copy</button></li>
+            </ul>
+            <div class="socials">
+              <a href="#" aria-label="Twitter">Twitter</a>
+              <a href="#" aria-label="GitHub">GitHub</a>
+              <a href="#" aria-label="LinkedIn">LinkedIn</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>© <span id="year"></span> Your Name. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#validator">Validator</a>
+        <a href="#projects">Projects</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
